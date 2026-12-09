@@ -1,0 +1,20 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities) source(none);
+@source "../components";
+@source "../frontend";
+@theme inline {
+  --font-sans: "Poppins", system-ui, sans-serif;
+  --color-background: #090b15;
+  --color-foreground: #f3f3ff;
+  --color-primary: #a5a0ff;
+  --color-primary-foreground: #101026;
+  --color-muted: #141a2b;
+  --color-muted-foreground: #a6abc4;
+  --color-border: #29334b;
+  --color-card: #111626;
+  --color-card-foreground: #f3f3ff;
+  --radius: 0.75rem;
+}
+/* Avoid Tailwind's preflight overriding the existing workbench styles. */
+#beam-root, #guide-root { font-family: "Poppins", system-ui, sans-serif; }

@@ -1,0 +1,2 @@
+import { BeamsBackground } from "@/components/ui/beams-background";
+export function BeamsBackgroundDemo(){return <BeamsBackground className="min-h-[320px]" intensity="medium"><div className="flex min-h-[320px] flex-col items-center justify-center gap-3 px-4 text-center"><h1 className="text-4xl font-semibold text-white md:text-6xl">RAG Studio AI</h1><p className="text-white/70">Your knowledge, intelligently connected.</p></div></BeamsBackground>;}
