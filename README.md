@@ -1,5 +1,7 @@
 # RAG Studio AI
 
+**Live website:** [https://rag-studio-ai.vercel.app](https://rag-studio-ai.vercel.app)
+
 [![CI](https://github.com/Omkar10-cr/RAG-Studio-AI/actions/workflows/tests.yml/badge.svg)](https://github.com/Omkar10-cr/RAG-Studio-AI/actions/workflows/tests.yml) · [Live application](https://rag-studio-ai.vercel.app) · [Course source](https://github.com/langchain-ai/rag-from-scratch)
 
 A Python knowledge workbench inspired by Lance Martin's **Learn RAG From Scratch** course. Explore retrieval-augmented generation with your own documents, inspect the retrieval trace, switch among 14 strategies and compare their answers. The 17-part course map links to the original video timestamps.
